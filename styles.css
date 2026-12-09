@@ -1,0 +1,22 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+p {
+    text-align: center;
+}
+
+input {
+    display: block;
+    width: 250px;
+    margin: 0 auto;
+
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+}
