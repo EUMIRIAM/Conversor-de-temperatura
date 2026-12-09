@@ -10,16 +10,16 @@ Desenvolvi para melhorar o meu aprendizado.
 
 ## Tecnologias utilizadas
 
--HTML5
--CSS3
--JavaScript
+.HTML5
+.CSS3
+.JavaScript
 
 ## Funcionalidades
 
--Recebe um valor digitado pelo usuário.
--Aguarda o usuário clicar no botão.
--Converte a temperatura de Celsius para Fahrenheit.
--Exibe o resultado na página.
+.Recebe um valor digitado pelo usuário.
+.Aguarda o usuário clicar no botão.
+.Converte a temperatura de Celsius para Fahrenheit.
+.Exibe o resultado na página.
 
 ## Como executar o projeto
 
