@@ -2,7 +2,7 @@
 
 ## Descrição
 
-Projeto converte valor de Celsius para Fahrenheit informado pelo usuário.
+Projeto converte um valor em Celsius para Fahrenheit informado pelo usuário.
 
 ## Objetivo
 
